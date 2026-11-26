@@ -38,6 +38,15 @@ node scripts/extract-itens-magicos-livro-shadowdark.js "$LIV" "Referências/Shad
 
 Executar os `extract-*` com `cwd` = `repos/escudo-mestre-shadowdarkrpg-webapp`; passar paths absolutos ou relativos ao vault.
 
+## Delegar via Task (`escudo-migrate-fantasia`)
+
+Offload de migrate + `yarn test:run`. O **pai** decide commit/push/deploy.
+
+1. No hub: template `.cursor/skills/hub-subagentes/SKILL.md` (`escudo-migrate-fantasia`).
+2. Task `generalPurpose` com cwd = este webapp.
+3. Com o relatório: rever `public/data/`; seguir com pre-entrega se for entrega Pages.
+4. Worker **não** faz commit/push nem ingere Astraldark privado.
+
 ## Guardrails
 
 - Astraldark no PWA: só glossário **público** (skill `astraldark` no Fantasia)
