@@ -196,7 +196,11 @@ function parseBlocksH3(sectionMd) {
   for (const part of parts) {
     const lines = part.split("\n");
     const nome = lines[0].trim();
-    const body = lines.slice(1).join("\n").trim();
+    // Truncate at next H1/H2 chapter so trailing sections don't pollute the last spell.
+    let body = lines.slice(1).join("\n");
+    const nextHeading = body.search(/\n#+\s+/);
+    if (nextHeading >= 0) body = body.slice(0, nextHeading);
+    body = body.replace(/\n---+\s*$/g, "").trim();
     blocks.push({ nome, body });
   }
   return blocks;

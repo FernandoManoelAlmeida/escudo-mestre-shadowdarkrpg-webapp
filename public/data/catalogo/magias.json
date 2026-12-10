@@ -10,7 +10,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "absorver",
@@ -24,7 +26,7 @@
         "mago": 2
       },
       "duracao": "5 rodadas",
-      "alcance": "Auto"
+      "alcance": "Pessoal"
     },
     {
       "id": "alarme",
@@ -37,7 +39,8 @@
       "grau": {
         "mago": 1
       },
-      "duracao": "1 dia"
+      "duracao": "1 dia",
+      "alcance": "Adjacente"
     },
     {
       "id": "alquimia",
@@ -49,7 +52,9 @@
       ],
       "grau": {
         "druida": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "alterar-se",
@@ -68,7 +73,8 @@
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
       ],
-      "duracao": "5 rodadas"
+      "duracao": "5 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "alucinac-a-o",
@@ -80,7 +86,9 @@
       ],
       "grau": {
         "vidente": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "ana-tema",
@@ -92,7 +100,9 @@
       ],
       "grau": {
         "bruxa": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "animar-mortos",
@@ -105,19 +115,22 @@
       "grau": {
         "mago": 3
       },
-      "duracao": "1 dia"
+      "duracao": "1 dia",
+      "alcance": "Adjacente"
     },
     {
       "id": "apaziguar",
       "nome": "APAZIGUAR",
-      "descricao": "Intervalo: Perto\n\nEscolha uma criatura dentro do alcance de NV 3 ou menos. Ele deve fazer um Teste de Moral (criaturas imunes a testes de Moral não são afetadas por esta Magia).",
+      "descricao": "Escolha uma criatura dentro do alcance de NV 3 ou menos. Ele deve fazer um Teste de Moral (criaturas imunes a testes de Moral não são afetadas por esta Magia).",
       "origem": "Cursed Scroll 6 - City of Masks pt-BR",
       "listas": [
         "mago"
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "arma-purificadora",
@@ -129,7 +142,9 @@
       ],
       "grau": {
         "sacerdote": 2
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "arma-sagrada",
@@ -141,7 +156,9 @@
       ],
       "grau": {
         "sacerdote": 1
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "armadura-arcana",
@@ -153,7 +170,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "arrombar",
@@ -165,7 +184,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "a-rvore-do-mundo",
@@ -177,7 +198,9 @@
       ],
       "grau": {
         "vidente": 5
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "augu-rio",
@@ -195,7 +218,9 @@
       "origens": [
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
-      ]
+      ],
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "banir",
@@ -208,6 +233,7 @@
       "grau": {
         "mago": 3
       },
+      "duracao": "instantânea",
       "alcance": "Perto"
     },
     {
@@ -220,7 +246,9 @@
       ],
       "grau": {
         "sacerdote": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "bola-de-fogo",
@@ -232,7 +260,9 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "bolha-de-ar",
@@ -261,6 +291,7 @@
       "grau": {
         "bruxa": 3
       },
+      "duracao": "concentração",
       "alcance": "no mesmo plano"
     },
     {
@@ -274,7 +305,8 @@
       "grau": {
         "bruxa": 1
       },
-      "duracao": "1 rodada"
+      "duracao": "1 rodada",
+      "alcance": "Adjacente"
     },
     {
       "id": "ca-ntico",
@@ -286,7 +318,9 @@
       ],
       "grau": {
         "vidente": 1
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "carvalho-freixo-e-espinheiro",
@@ -298,7 +332,9 @@
       ],
       "grau": {
         "bruxa": 1
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "casca-viva",
@@ -327,7 +363,8 @@
       "grau": {
         "druida": 2
       },
-      "duracao": "5 rodadas"
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "cegueira-surdez",
@@ -339,7 +376,9 @@
       ],
       "grau": {
         "sacerdote": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "chuva-de-sapos",
@@ -351,7 +390,9 @@
       ],
       "grau": {
         "bruxa": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "ci-rculo-ma-gico",
@@ -363,12 +404,14 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "clara-o",
       "nome": "CLARÃO",
-      "descricao": "Intervalo: Perto\n\nUm flash de luz branca e ofuscante irrompe de você. Todos os inimigos ao alcance que o virem serão Cego enquanto a Magia durar.",
+      "descricao": "Um flash de luz branca e ofuscante irrompe de você. Todos os inimigos ao alcance que o virem serão Cego enquanto a Magia durar.",
       "origem": "Cursed Scroll 6 - City of Masks pt-BR",
       "listas": [
         "mago"
@@ -376,7 +419,8 @@
       "grau": {
         "mago": 1
       },
-      "duracao": "1 Rodada"
+      "duracao": "1 rodada",
+      "alcance": "Perto"
     },
     {
       "id": "cogumelo",
@@ -388,7 +432,9 @@
       ],
       "grau": {
         "bruxa": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "coluna-de-chamas",
@@ -400,7 +446,9 @@
       ],
       "grau": {
         "sacerdote": 4
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "comando",
@@ -412,7 +460,9 @@
       ],
       "grau": {
         "sacerdote": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Longe"
     },
     {
       "id": "comunha-o",
@@ -424,7 +474,9 @@
       ],
       "grau": {
         "sacerdote": 4
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "confusa-o",
@@ -436,7 +488,9 @@
       ],
       "grau": {
         "mago": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "controlar-a-gua",
@@ -450,7 +504,9 @@
       "grau": {
         "mago": 4,
         "sacerdote": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Longe"
     },
     {
       "id": "corvo",
@@ -463,6 +519,7 @@
       "grau": {
         "vidente": 3
       },
+      "duracao": "instantânea",
       "alcance": "ilimitado"
     },
     {
@@ -475,7 +532,9 @@
       ],
       "grau": {
         "bruxa": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "criar-ar",
@@ -504,7 +563,8 @@
       "grau": {
         "mago": 5
       },
-      "duracao": "1 dia"
+      "duracao": "1 dia",
+      "alcance": "Adjacente"
     },
     {
       "id": "criar-passagem",
@@ -516,7 +576,9 @@
       ],
       "grau": {
         "mago": 4
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "cu-pula-antimagia",
@@ -528,7 +590,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "cura",
@@ -540,7 +604,9 @@
       ],
       "grau": {
         "sacerdote": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "cura-em-massa",
@@ -552,7 +618,9 @@
       ],
       "grau": {
         "sacerdote": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "curar-ferimentos",
@@ -564,7 +632,9 @@
       ],
       "grau": {
         "sacerdote": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "danc-a-das-sombras",
@@ -577,7 +647,8 @@
       "grau": {
         "bruxa": 1
       },
-      "duracao": "3 rodadas"
+      "duracao": "3 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "debilitar-mente",
@@ -590,8 +661,8 @@
       "grau": {
         "mago": 5
       },
-      "duracao": "** 10 rodadas",
-      "alcance": "** Perto"
+      "duracao": "10 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "dedo-da-morte",
@@ -603,7 +674,9 @@
       ],
       "grau": {
         "bruxa": 9
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "descanso-eterno",
@@ -615,7 +688,9 @@
       ],
       "grau": {
         "sacerdote": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "desejo",
@@ -627,7 +702,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "desintegrar",
@@ -639,7 +716,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "destino",
@@ -651,7 +730,9 @@
       ],
       "grau": {
         "vidente": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "destruic-a-o",
@@ -663,7 +744,9 @@
       ],
       "grau": {
         "sacerdote": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "detectar-magia",
@@ -675,7 +758,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "detectar-pensamentos",
@@ -687,7 +772,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "disco-flutuante",
@@ -699,7 +786,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "dissipar-magia",
@@ -711,7 +800,9 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "domi-nios",
@@ -723,7 +814,9 @@
       ],
       "grau": {
         "sacerdote": 5
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "empurrar-puxar",
@@ -736,6 +829,7 @@
       "grau": {
         "mago": 2
       },
+      "duracao": "instantânea",
       "alcance": "Perto"
     },
     {
@@ -755,7 +849,8 @@
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
       ],
-      "duracao": "1d8 dias"
+      "duracao": "1d8 dias",
+      "alcance": "Perto"
     },
     {
       "id": "encarar-o-vazio",
@@ -767,7 +862,9 @@
       ],
       "grau": {
         "bruxa": 6
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Longe"
     },
     {
       "id": "enfraquecer",
@@ -779,7 +876,9 @@
       ],
       "grau": {
         "bruxa": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "enganar",
@@ -791,7 +890,9 @@
       ],
       "grau": {
         "bruxa": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "enxame",
@@ -803,7 +904,9 @@
       ],
       "grau": {
         "bruxa": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Longe"
     },
     {
       "id": "escudo-da-fe",
@@ -815,7 +918,9 @@
       ],
       "grau": {
         "sacerdote": 1
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "esfera-resiliente",
@@ -827,7 +932,9 @@
       ],
       "grau": {
         "mago": 4
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "estase",
@@ -840,7 +947,8 @@
       "grau": {
         "mago": 4
       },
-      "duracao": "Indefinite"
+      "duracao": "indefinida",
+      "alcance": "Adjacente"
     },
     {
       "id": "evocar-fu-ria",
@@ -853,7 +961,8 @@
       "grau": {
         "vidente": 1
       },
-      "duracao": "1d4 rodadas"
+      "duracao": "1d4 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "expulsar",
@@ -866,6 +975,7 @@
       "grau": {
         "vidente": 3
       },
+      "duracao": "concentração",
       "alcance": "Longe"
     },
     {
@@ -878,7 +988,9 @@
       ],
       "grau": {
         "sacerdote": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "expulsar-profano",
@@ -890,7 +1002,9 @@
       ],
       "grau": {
         "sacerdote": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "fabricar",
@@ -902,7 +1016,9 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "fala-verdadeira",
@@ -914,7 +1030,9 @@
       ],
       "grau": {
         "druida": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "falar-com-mortos",
@@ -928,7 +1046,13 @@
       "grau": {
         "mago": 3,
         "sacerdote": 3
-      }
+      },
+      "origens": [
+        "livro",
+        "Cursed Scroll 1 - Diabruras pt-BR"
+      ],
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "fale-com-o-objeto",
@@ -940,7 +1064,23 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
+    },
+    {
+      "id": "fantasmas",
+      "nome": "FANTASMAS",
+      "descricao": "Você conjura uma ilusão aterrorizante na mente de um alvo de NV 3 ou menos no alcance.\n\nQuando conjurada em um alvo já possuído, a entidade possuidora faz um teste de CAR contra a última rolagem de conjuração. Em falha, a entidade é expulsa.\n\nO alvo deve imediatamente fazer um teste de moral.",
+      "origem": "Cursed Scroll 5 - Preview pt-BR",
+      "listas": [
+        "mago"
+      ],
+      "grau": {
+        "mago": 2
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "fantoche",
@@ -952,7 +1092,9 @@
       ],
       "grau": {
         "bruxa": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "flecha-a-cida",
@@ -964,12 +1106,14 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Longe"
     },
     {
       "id": "forjar-elmo",
       "nome": "FORJAR ELMO",
-      "descricao": "Toque cadeira Grande ou menor + bastão de cristal (500 PO, consumido). Vira elmo permanente.\n\n---",
+      "descricao": "Toque cadeira Grande ou menor + bastão de cristal (500 PO, consumido). Vira elmo permanente.",
       "origem": "astraldark",
       "listas": [
         "mago"
@@ -991,7 +1135,9 @@
       ],
       "grau": {
         "vidente": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "forma-gasosa",
@@ -1003,12 +1149,14 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "fundir",
       "nome": "FUNDIR",
-      "descricao": "Intervalo: Self\n\nVocê se funde ligeiramente com o plano etéreo, libertando-se dos obstáculos físicos.\n\nVocê pode ignorar qualquer efeito que possa impactar seu Movimento durante a Magia.",
+      "descricao": "Você se funde ligeiramente com o plano etéreo, libertando-se dos obstáculos físicos.\n\nVocê pode ignorar qualquer efeito que possa impactar seu Movimento durante a Magia.",
       "origem": "Cursed Scroll 6 - City of Masks pt-BR",
       "listas": [
         "mago"
@@ -1016,7 +1164,8 @@
       "grau": {
         "mago": 2
       },
-      "duracao": "5 rodadas"
+      "duracao": "5 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "gafanhoto",
@@ -1029,7 +1178,7 @@
       "grau": {
         "druida": 3
       },
-      "duracao": "Focus",
+      "duracao": "concentração",
       "alcance": "Perto"
     },
     {
@@ -1043,12 +1192,13 @@
       "grau": {
         "mago": 4
       },
-      "duracao": "1 Semana"
+      "duracao": "1 semana",
+      "alcance": "Adjacente"
     },
     {
       "id": "guarda",
       "nome": "GUARDA",
-      "descricao": "Intervalo: Self\n\nVocê se protege com um feitiço mágico contra emboscadas.\n\nDurante a duração da Magia, você não pode ser Surpreso (você rola Iniciativa durante rodadas de Surpresa e é tratado como consciente de todos os inimigos).",
+      "descricao": "Você se protege com um feitiço mágico contra emboscadas.\n\nDurante a duração da Magia, você não pode ser Surpreso (você rola Iniciativa durante rodadas de Surpresa e é tratado como consciente de todos os inimigos).",
       "origem": "Cursed Scroll 6 - City of Masks pt-BR",
       "listas": [
         "mago"
@@ -1056,7 +1206,8 @@
       "grau": {
         "mago": 1
       },
-      "duracao": "10 rodadas"
+      "duracao": "10 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "hipnotizar",
@@ -1068,19 +1219,23 @@
       ],
       "grau": {
         "bruxa": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "identificar",
       "nome": "IDENTIFICAR",
-      "descricao": "Intervalo: toque\n\nVocê aprende todas as propriedades mágicas de um Item que toca. Você não pode lançar esta Magia novamente até completar um descanso.",
+      "descricao": "Você aprende todas as propriedades mágicas de um Item que toca. Você não pode lançar esta Magia novamente até completar um descanso.",
       "origem": "Cursed Scroll 6 - City of Masks pt-BR",
       "listas": [
         "mago"
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "ilusa-o",
@@ -1092,7 +1247,9 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Longe"
     },
     {
       "id": "imobilizar-monstro",
@@ -1104,7 +1261,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "imobilizar-pessoa",
@@ -1116,7 +1275,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "instilar",
@@ -1149,7 +1310,8 @@
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
       ],
-      "duracao": "10 rodadas"
+      "duracao": "10 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "invocar-extraplanar",
@@ -1161,7 +1323,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "invocar-tempestade",
@@ -1175,7 +1339,7 @@
         "druida": 4
       },
       "duracao": "10 rodadas",
-      "alcance": "1,5 km"
+      "alcance": "1 milha"
     },
     {
       "id": "ira",
@@ -1187,7 +1351,9 @@
       ],
       "grau": {
         "sacerdote": 4
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "jarro-de-alma",
@@ -1200,7 +1366,8 @@
       "grau": {
         "bruxa": 9
       },
-      "duracao": "permanente"
+      "duracao": "permanente",
+      "alcance": "Adjacente"
     },
     {
       "id": "julgamento",
@@ -1212,7 +1379,9 @@
       ],
       "grau": {
         "sacerdote": 5
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "ler-as-runas",
@@ -1224,7 +1393,9 @@
       ],
       "grau": {
         "vidente": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "levitac-a-o",
@@ -1236,7 +1407,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "luz",
@@ -1251,7 +1424,8 @@
         "mago": 1,
         "sacerdote": 1
       },
-      "duracao": "1 hora de tempo real"
+      "duracao": "1 hora de tempo real",
+      "alcance": "Adjacente"
     },
     {
       "id": "luz-de-bruxa",
@@ -1263,7 +1437,9 @@
       ],
       "grau": {
         "bruxa": 1
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "ma-e-da-noite",
@@ -1275,7 +1451,9 @@
       ],
       "grau": {
         "bruxa": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "magnetizar",
@@ -1288,7 +1466,8 @@
       "grau": {
         "druida": 2
       },
-      "duracao": "5 rodadas"
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "manto-da-noite",
@@ -1301,7 +1480,8 @@
       "grau": {
         "bruxa": 4
       },
-      "duracao": "8 rodadas"
+      "duracao": "8 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "ma-os-flamejantes",
@@ -1313,7 +1493,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "mau-olhado",
@@ -1325,7 +1507,9 @@
       ],
       "grau": {
         "bruxa": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "mesmerismo-de-mazzim",
@@ -1338,8 +1522,8 @@
       "grau": {
         "mago": 3
       },
-      "duracao": "** Foco",
-      "alcance": "** Perto"
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "metamorfose",
@@ -1357,7 +1541,9 @@
       "origens": [
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
-      ]
+      ],
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "mice-lio",
@@ -1370,6 +1556,7 @@
       "grau": {
         "druida": 4
       },
+      "duracao": "instantânea",
       "alcance": "Pessoal"
     },
     {
@@ -1382,7 +1569,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "muralha-de-energia",
@@ -1394,7 +1583,9 @@
       ],
       "grau": {
         "mago": 4
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "ne-voa",
@@ -1406,7 +1597,9 @@
       ],
       "grau": {
         "bruxa": 1
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "ne-voa-mortal",
@@ -1418,7 +1611,9 @@
       ],
       "grau": {
         "mago": 4
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Longe"
     },
     {
       "id": "nomear",
@@ -1430,7 +1625,9 @@
       ],
       "grau": {
         "druida": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "objeto-fixo",
@@ -1442,7 +1639,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "obstruir-porta",
@@ -1454,7 +1653,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "olho-arcano",
@@ -1466,7 +1667,9 @@
       ],
       "grau": {
         "mago": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "olho-de-gato",
@@ -1478,7 +1681,9 @@
       ],
       "grau": {
         "bruxa": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "olho-maligno",
@@ -1491,8 +1696,8 @@
       "grau": {
         "mago": 1
       },
-      "duracao": "** Instantânea",
-      "alcance": "** Perto"
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "orbe-prisma-tico",
@@ -1504,7 +1709,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "ossos-de-vidro",
@@ -1516,7 +1723,9 @@
       ],
       "grau": {
         "bruxa": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "oxidar",
@@ -1528,7 +1737,9 @@
       ],
       "grau": {
         "druida": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "palavra-de-poder-matar",
@@ -1540,7 +1751,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "pa-ntano-borbulhante",
@@ -1553,7 +1766,8 @@
       "grau": {
         "bruxa": 2
       },
-      "duracao": "5 rodadas"
+      "duracao": "5 rodadas",
+      "alcance": "Longe"
     },
     {
       "id": "passo-nebuloso",
@@ -1565,7 +1779,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "passo-oni-rico",
@@ -1577,7 +1793,9 @@
       ],
       "grau": {
         "bruxa": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "pele-de-cortic-a",
@@ -1603,7 +1821,9 @@
       ],
       "grau": {
         "mago": 4
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "permane-ncia",
@@ -1616,7 +1836,8 @@
       "grau": {
         "mago": 5
       },
-      "duracao": "1 Ano"
+      "duracao": "1 ano",
+      "alcance": "Adjacente"
     },
     {
       "id": "pesadelo",
@@ -1629,6 +1850,7 @@
       "grau": {
         "bruxa": 4
       },
+      "duracao": "concentração",
       "alcance": "no mesmo plano"
     },
     {
@@ -1641,7 +1863,9 @@
       ],
       "grau": {
         "sacerdote": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     },
     {
       "id": "poc-a-o",
@@ -1653,7 +1877,9 @@
       ],
       "grau": {
         "vidente": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "polimorfia",
@@ -1672,7 +1898,8 @@
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
       ],
-      "duracao": "10 rodadas"
+      "duracao": "10 rodadas",
+      "alcance": "Adjacente"
     },
     {
       "id": "porta-dimensional",
@@ -1690,7 +1917,9 @@
       "origens": [
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
-      ]
+      ],
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "pressa-gio",
@@ -1708,7 +1937,9 @@
       "origens": [
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
-      ]
+      ],
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "pressa-gio-de-freya",
@@ -1721,7 +1952,8 @@
       "grau": {
         "vidente": 4
       },
-      "duracao": "1d6 rodadas"
+      "duracao": "1d6 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "profecia",
@@ -1733,12 +1965,14 @@
       ],
       "grau": {
         "sacerdote": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "proibir",
       "nome": "PROIBIR",
-      "descricao": "Intervalo: Self\n\nAs criaturas não podem se teletransportar FOR dentro, FOR fora ou dentro de uma área de efeito que se estenda até Perto x2 de você. Esta área de efeito se mover com você.",
+      "descricao": "As criaturas não podem se teletransportar FOR dentro, FOR fora ou dentro de uma área de efeito que se estenda até Perto x2 de você. Esta área de efeito se mover com você.",
       "origem": "Cursed Scroll 6 - City of Masks pt-BR",
       "listas": [
         "mago"
@@ -1746,7 +1980,8 @@
       "grau": {
         "mago": 3
       },
-      "duracao": "10 rodadas"
+      "duracao": "10 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "protec-a-o-contra-energia",
@@ -1758,7 +1993,9 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "protec-a-o-contra-o-bem",
@@ -1771,8 +2008,8 @@
       "grau": {
         "mago": 1
       },
-      "duracao": "** Foco",
-      "alcance": "** Adjacente"
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "protec-a-o-contra-o-mal",
@@ -1786,7 +2023,9 @@
       "grau": {
         "mago": 1,
         "sacerdote": 1
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "purificar",
@@ -1798,7 +2037,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "queda-suave",
@@ -1810,7 +2051,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Pessoal"
     },
     {
       "id": "ragnarok",
@@ -1823,6 +2066,7 @@
       "grau": {
         "vidente": 5
       },
+      "duracao": "instantânea",
       "alcance": "Longe"
     },
     {
@@ -1835,7 +2079,9 @@
       ],
       "grau": {
         "bruxa": 4
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "reflexos",
@@ -1847,7 +2093,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "regenerac-a-o",
@@ -1859,7 +2107,9 @@
       ],
       "grau": {
         "sacerdote": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "rela-mpago",
@@ -1871,7 +2121,9 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "remeter",
@@ -1884,6 +2136,7 @@
       "grau": {
         "mago": 3
       },
+      "duracao": "instantânea",
       "alcance": "ilimitado"
     },
     {
@@ -1896,7 +2149,9 @@
       ],
       "grau": {
         "sacerdote": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "revelar",
@@ -1909,6 +2164,7 @@
       "grau": {
         "mago": 1
       },
+      "duracao": "instantânea",
       "alcance": "Perto"
     },
     {
@@ -1921,7 +2177,9 @@
       ],
       "grau": {
         "bruxa": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "sabedoria-de-odin",
@@ -1934,7 +2192,8 @@
       "grau": {
         "vidente": 4
       },
-      "duracao": "1d6 rodadas"
+      "duracao": "1d6 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "sacrifi-cio",
@@ -1946,7 +2205,9 @@
       ],
       "grau": {
         "vidente": 2
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "seda-de-aranha",
@@ -1958,7 +2219,9 @@
       ],
       "grau": {
         "bruxa": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "serpente-do-mundo",
@@ -1970,7 +2233,9 @@
       ],
       "grau": {
         "vidente": 5
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "silenciar-elmo",
@@ -1996,7 +2261,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Longe"
     },
     {
       "id": "sono",
@@ -2008,7 +2275,9 @@
       ],
       "grau": {
         "mago": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "sopro",
@@ -2034,7 +2303,9 @@
       ],
       "grau": {
         "bruxa": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "teia",
@@ -2046,7 +2317,9 @@
       ],
       "grau": {
         "mago": 2
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Longe"
     },
     {
       "id": "telecinese",
@@ -2058,7 +2331,9 @@
       ],
       "grau": {
         "mago": 4
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Longe"
     },
     {
       "id": "teleporte",
@@ -2070,7 +2345,9 @@
       ],
       "grau": {
         "mago": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "terremoto",
@@ -2083,6 +2360,7 @@
       "grau": {
         "druida": 5
       },
+      "duracao": "instantânea",
       "alcance": "Perto x2"
     },
     {
@@ -2095,7 +2373,9 @@
       ],
       "grau": {
         "vidente": 1
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "transic-a-o-planar",
@@ -2109,7 +2389,9 @@
       "grau": {
         "mago": 5,
         "sacerdote": 5
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Adjacente"
     },
     {
       "id": "trapac-a-de-loki",
@@ -2121,7 +2403,9 @@
       ],
       "grau": {
         "vidente": 4
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "travessura",
@@ -2134,8 +2418,8 @@
       "grau": {
         "mago": 1
       },
-      "duracao": "** 5 rodadas",
-      "alcance": "** Perto"
+      "duracao": "5 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "trova-o-de-thor",
@@ -2148,6 +2432,7 @@
       "grau": {
         "vidente": 4
       },
+      "duracao": "instantânea",
       "alcance": "Longe"
     },
     {
@@ -2160,7 +2445,9 @@
       ],
       "grau": {
         "bruxa": 3
-      }
+      },
+      "duracao": "instantânea",
+      "alcance": "Perto"
     },
     {
       "id": "valqui-ria",
@@ -2173,7 +2460,8 @@
       "grau": {
         "vidente": 5
       },
-      "duracao": "10 rodadas"
+      "duracao": "10 rodadas",
+      "alcance": "Perto"
     },
     {
       "id": "vassoura-voadora",
@@ -2185,7 +2473,9 @@
       ],
       "grau": {
         "bruxa": 3
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Pessoal"
     },
     {
       "id": "veneno",
@@ -2198,7 +2488,22 @@
       "grau": {
         "bruxa": 2
       },
-      "duracao": "5 rodadas"
+      "duracao": "5 rodadas",
+      "alcance": "Adjacente"
+    },
+    {
+      "id": "vento-sussurrante",
+      "nome": "VENTO SUSSURRANTE",
+      "descricao": "Envias uma mensagema breve e sussurrada que chega a qualquer criatura ao alcance.",
+      "origem": "Cursed Scroll 4 - River of Night pt-BR",
+      "listas": [
+        "druida"
+      ],
+      "grau": {
+        "druida": 1
+      },
+      "duracao": "instantânea",
+      "alcance": "Longe"
     },
     {
       "id": "vide-ncia",
@@ -2216,7 +2521,23 @@
       "origens": [
         "livro",
         "Cursed Scroll 1 - Diabruras pt-BR"
-      ]
+      ],
+      "duracao": "concentração",
+      "alcance": "Pessoal"
+    },
+    {
+      "id": "vincular-alma",
+      "nome": "VINCULAR ALMA",
+      "descricao": "Você sela a alma de uma criatura viva, impedindo que magia a afete.\n\nUma criatura que você toca se torna praticamente imune a todas as magias. Enquanto a magia durar, qualquer outra magia (benéfica ou prejudicial) que tenha a criatura como alvo será conjurada com CD 18.\n\nEsta magia se encerra assim que o alvo for afetado por outra magia.",
+      "origem": "Cursed Scroll 3 - Sol da Meia-Noite pt-BR",
+      "listas": [
+        "vidente"
+      ],
+      "grau": {
+        "vidente": 2
+      },
+      "duracao": "concentração",
+      "alcance": "Adjacente"
     },
     {
       "id": "vinganc-a-divina",
@@ -2228,7 +2549,23 @@
       ],
       "grau": {
         "sacerdote": 5
-      }
+      },
+      "duracao": "10 rodadas",
+      "alcance": "Pessoal"
+    },
+    {
+      "id": "visco",
+      "nome": "VISCO",
+      "descricao": "Duas criaturas que você possa ver, e que estejam Perto de você, ficam encantadas uma pela outra por 1d8 dias.\n\nCada vez que uma das criaturas afetadas sofrer dano, ela pode fazer um teste de CAR CD 15. Em um sucesso, a magia se encerra.",
+      "origem": "Cursed Scroll 1 - Diabruras pt-BR",
+      "listas": [
+        "bruxa"
+      ],
+      "grau": {
+        "bruxa": 3
+      },
+      "duracao": "1d8 dias",
+      "alcance": "Perto"
     },
     {
       "id": "voo",
@@ -2240,7 +2577,9 @@
       ],
       "grau": {
         "mago": 3
-      }
+      },
+      "duracao": "5 rodadas",
+      "alcance": "Pessoal"
     },
     {
       "id": "zona-da-verdade",
@@ -2252,7 +2591,9 @@
       ],
       "grau": {
         "sacerdote": 2
-      }
+      },
+      "duracao": "concentração",
+      "alcance": "Perto"
     }
   ]
 }
