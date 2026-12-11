@@ -1,0 +1,592 @@
+{
+  "generatedAt": "2026-12-10T12:30:25.055Z",
+  "files": [
+    {
+      "path": "/.nojekyll",
+      "revision": "e3b0c44298fc1c14"
+    },
+    {
+      "path": "/branding/astraldark-supplement-banner.png",
+      "revision": "cd70af4e066ec461"
+    },
+    {
+      "path": "/branding/third-party-shadowdark-logo-white.png",
+      "revision": "cc051526abf01ac0"
+    },
+    {
+      "path": "/data/ameacas-tokens.json",
+      "revision": "9db93a98fb26e389"
+    },
+    {
+      "path": "/data/ameacas.json",
+      "revision": "61a5b79f86203b94"
+    },
+    {
+      "path": "/data/catalogo/ancestralidades.json",
+      "revision": "bf504e4c26eddd96"
+    },
+    {
+      "path": "/data/catalogo/antecedentes.json",
+      "revision": "41bbd7ce1e743dff"
+    },
+    {
+      "path": "/data/catalogo/classes.json",
+      "revision": "13a4e3fe37443cf3"
+    },
+    {
+      "path": "/data/catalogo/itens-magicos.json",
+      "revision": "4c1374212152b095"
+    },
+    {
+      "path": "/data/catalogo/magias.json",
+      "revision": "8866267a5a53cfbe"
+    },
+    {
+      "path": "/data/catalogo/regras-homebrew.json",
+      "revision": "76b4943d61319a87"
+    },
+    {
+      "path": "/data/escudo-shadowdark.json",
+      "revision": "85df31aad3b2134b"
+    },
+    {
+      "path": "/data/tabelas/algo-acontece.json",
+      "revision": "2fc4c905c29043d0"
+    },
+    {
+      "path": "/data/tabelas/armadilhas.json",
+      "revision": "908fef68cf2ca7d1"
+    },
+    {
+      "path": "/data/tabelas/armas-comuns.json",
+      "revision": "74b0357f60b6a158"
+    },
+    {
+      "path": "/data/tabelas/assentamento-alinhamento.json",
+      "revision": "14ee46fa236a52de"
+    },
+    {
+      "path": "/data/tabelas/assentamento-distrito.json",
+      "revision": "139b671fd9bfae34"
+    },
+    {
+      "path": "/data/tabelas/assentamento-nome-estilo.json",
+      "revision": "f333a8b9eb7be651"
+    },
+    {
+      "path": "/data/tabelas/assentamento-nome-exemplos.json",
+      "revision": "f5f4762ba3660687"
+    },
+    {
+      "path": "/data/tabelas/assentamento-poi-academico.json",
+      "revision": "92b3573785524496"
+    },
+    {
+      "path": "/data/tabelas/assentamento-poi-alto.json",
+      "revision": "93321905a585cdf0"
+    },
+    {
+      "path": "/data/tabelas/assentamento-poi-artesao.json",
+      "revision": "583d1070596bcb45"
+    },
+    {
+      "path": "/data/tabelas/assentamento-poi-baixo.json",
+      "revision": "b75453555127349b"
+    },
+    {
+      "path": "/data/tabelas/assentamento-poi-castelo.json",
+      "revision": "c365557028986d13"
+    },
+    {
+      "path": "/data/tabelas/assentamento-poi-comercial.json",
+      "revision": "b66fe52fd78a4599"
+    },
+    {
+      "path": "/data/tabelas/assentamento-poi-periferia.json",
+      "revision": "a55840999ed9a0ed"
+    },
+    {
+      "path": "/data/tabelas/assentamento-poi-religioso.json",
+      "revision": "024025cdbc637110"
+    },
+    {
+      "path": "/data/tabelas/assentamento-tipo.json",
+      "revision": "446564e97367b7e4"
+    },
+    {
+      "path": "/data/tabelas/atividade-criaturas.json",
+      "revision": "bfd3287064951127"
+    },
+    {
+      "path": "/data/tabelas/distancia-inicial-encontro.json",
+      "revision": "6abc0231c7b13191"
+    },
+    {
+      "path": "/data/tabelas/encontro-artico.json",
+      "revision": "7bf82cb630cceb48"
+    },
+    {
+      "path": "/data/tabelas/encontro-cavernas.json",
+      "revision": "050608442144f62d"
+    },
+    {
+      "path": "/data/tabelas/encontro-deserto.json",
+      "revision": "b322e9fb97044302"
+    },
+    {
+      "path": "/data/tabelas/encontro-distrito-alto.json",
+      "revision": "9c5384df569dcbe2"
+    },
+    {
+      "path": "/data/tabelas/encontro-distrito-artesao.json",
+      "revision": "adc9886cb041613f"
+    },
+    {
+      "path": "/data/tabelas/encontro-distrito-baixo.json",
+      "revision": "23f5a39b39f9dc04"
+    },
+    {
+      "path": "/data/tabelas/encontro-distrito-comercial.json",
+      "revision": "b6312e223ef7b037"
+    },
+    {
+      "path": "/data/tabelas/encontro-distrito-do-castelo.json",
+      "revision": "02aefa1104c708fb"
+    },
+    {
+      "path": "/data/tabelas/encontro-distrito-religioso.json",
+      "revision": "92c16f5d31220189"
+    },
+    {
+      "path": "/data/tabelas/encontro-distrito-universitario.json",
+      "revision": "666e88acb56453d6"
+    },
+    {
+      "path": "/data/tabelas/encontro-florestas.json",
+      "revision": "3f7cee7bf903a658"
+    },
+    {
+      "path": "/data/tabelas/encontro-montanhas.json",
+      "revision": "0904a6ac60a5f94c"
+    },
+    {
+      "path": "/data/tabelas/encontro-oceano.json",
+      "revision": "79ea567386862ea9"
+    },
+    {
+      "path": "/data/tabelas/encontro-pantanos.json",
+      "revision": "867b298931fb6e98"
+    },
+    {
+      "path": "/data/tabelas/encontro-periferia.json",
+      "revision": "9af9f85caa808eab"
+    },
+    {
+      "path": "/data/tabelas/encontro-pradarias.json",
+      "revision": "8ddd92ead26868e7"
+    },
+    {
+      "path": "/data/tabelas/encontro-rios-e-costas.json",
+      "revision": "7beb17779c7a213c"
+    },
+    {
+      "path": "/data/tabelas/encontro-ruinas.json",
+      "revision": "78dd025f07259fdc"
+    },
+    {
+      "path": "/data/tabelas/encontro-selva.json",
+      "revision": "9ecc02ba4582a53a"
+    },
+    {
+      "path": "/data/tabelas/encontro-tavernas.json",
+      "revision": "ccdc0b071d6a338f"
+    },
+    {
+      "path": "/data/tabelas/encontro-tumbas.json",
+      "revision": "89a29aa6473f389c"
+    },
+    {
+      "path": "/data/tabelas/encontro-tuneis-profundos.json",
+      "revision": "285a18d759ea0637"
+    },
+    {
+      "path": "/data/tabelas/falha-magica-diabolica-1-3.json",
+      "revision": "c41c67af62eb70f3"
+    },
+    {
+      "path": "/data/tabelas/falha-magica-diabolica-4-5.json",
+      "revision": "821d21e76ae5d735"
+    },
+    {
+      "path": "/data/tabelas/falha-magica-mago-1-2.json",
+      "revision": "9d04844067605d95"
+    },
+    {
+      "path": "/data/tabelas/falha-magica-mago-3-4.json",
+      "revision": "ee7a215afff8c6d3"
+    },
+    {
+      "path": "/data/tabelas/falha-magica-mago-5.json",
+      "revision": "71f01d6351f459a3"
+    },
+    {
+      "path": "/data/tabelas/itens-magicos-aleatorios.json",
+      "revision": "9a6e2e4427bbd78a"
+    },
+    {
+      "path": "/data/tabelas/loja-clientes-interessantes.json",
+      "revision": "82b1dd13a8d51d0e"
+    },
+    {
+      "path": "/data/tabelas/loja-nome-conhecida.json",
+      "revision": "35583d489993f025"
+    },
+    {
+      "path": "/data/tabelas/loja-padrao.json",
+      "revision": "aaaaa8f91053eb2f"
+    },
+    {
+      "path": "/data/tabelas/loja-precaria.json",
+      "revision": "81a40807af3c2f9a"
+    },
+    {
+      "path": "/data/tabelas/loja-refinada.json",
+      "revision": "ee50f8b29e7d02a1"
+    },
+    {
+      "path": "/data/tabelas/nivel-perigo.json",
+      "revision": "5df2e1b900dc6001"
+    },
+    {
+      "path": "/data/tabelas/penitencia-sacerdote.json",
+      "revision": "f864478d33de015e"
+    },
+    {
+      "path": "/data/tabelas/perigos-ambientais.json",
+      "revision": "dc1f5810afef8241"
+    },
+    {
+      "path": "/data/tabelas/pnj-ancestralidade.json",
+      "revision": "f9fb28f109467c15"
+    },
+    {
+      "path": "/data/tabelas/pnj-caracteristicas.json",
+      "revision": "45967cb07af910ae"
+    },
+    {
+      "path": "/data/tabelas/pnj-idade.json",
+      "revision": "7b597257a41ba43c"
+    },
+    {
+      "path": "/data/tabelas/pnj-nome-ancestralidade.json",
+      "revision": "df4ac6bdb8be9302"
+    },
+    {
+      "path": "/data/tabelas/pnj-ocupacao.json",
+      "revision": "1c3e410a1a441bf3"
+    },
+    {
+      "path": "/data/tabelas/pnj-riqueza.json",
+      "revision": "0568b4541735b882"
+    },
+    {
+      "path": "/data/tabelas/reacao.json",
+      "revision": "9e2fe2acfb54a132"
+    },
+    {
+      "path": "/data/tabelas/rival-nivel.json",
+      "revision": "7a4a8b1bde557b80"
+    },
+    {
+      "path": "/data/tabelas/rival-renome.json",
+      "revision": "3201457101d66965"
+    },
+    {
+      "path": "/data/tabelas/rival-segredo.json",
+      "revision": "ce3bba24c1d62c5f"
+    },
+    {
+      "path": "/data/tabelas/rumores-taverna.json",
+      "revision": "d2b87722dbcf1cdc"
+    },
+    {
+      "path": "/data/tabelas/solodark-oraculo-detalhe.json",
+      "revision": "2d732845f8d12b93"
+    },
+    {
+      "path": "/data/tabelas/solodark-oraculo.json",
+      "revision": "32e99325b22b2cdf"
+    },
+    {
+      "path": "/data/tabelas/tabelas-index.json",
+      "revision": "c51edf96759dd946"
+    },
+    {
+      "path": "/data/tabelas/tesouro-encontro-po.json",
+      "revision": "1bd365ccd7898280"
+    },
+    {
+      "path": "/data/tabelas/tesouros-0-3.json",
+      "revision": "d70617c71046a146"
+    },
+    {
+      "path": "/data/tabelas/tesouros-10-mais.json",
+      "revision": "644e29b251949111"
+    },
+    {
+      "path": "/data/tabelas/tesouros-4-6.json",
+      "revision": "d58910667dfee7bc"
+    },
+    {
+      "path": "/data/tabelas/tesouros-7-9.json",
+      "revision": "e15939dc57089ff0"
+    },
+    {
+      "path": "/data/tabelas/teste-encontro.json",
+      "revision": "3fb15c8171a6f02c"
+    },
+    {
+      "path": "/data/tabelas/vidente-penitencia.json",
+      "revision": "3f02b8669c102431"
+    },
+    {
+      "path": "/data/tabelas/vidente-sacrificio-falha-grave.json",
+      "revision": "5283e1e64431050c"
+    },
+    {
+      "path": "/data/tabelas/xp-tesouro.json",
+      "revision": "035a43c824708768"
+    },
+    {
+      "path": "/fonts/JBLACK.TTF",
+      "revision": "807330b9b7ea942a"
+    },
+    {
+      "path": "/fonts/JBLACK.TXT",
+      "revision": "15e61d0857d1209f"
+    },
+    {
+      "path": "/icons/ameacas-icon.webp",
+      "revision": "5e7489c6376d425f"
+    },
+    {
+      "path": "/icons/dice/d10.svg",
+      "revision": "d980a6c693cdffab"
+    },
+    {
+      "path": "/icons/dice/d100.svg",
+      "revision": "d980a6c693cdffab"
+    },
+    {
+      "path": "/icons/dice/d12.svg",
+      "revision": "df66f26ecffc6448"
+    },
+    {
+      "path": "/icons/dice/d20.svg",
+      "revision": "28af6e37fb4a463d"
+    },
+    {
+      "path": "/icons/dice/d3.svg",
+      "revision": "e06656a570b915f2"
+    },
+    {
+      "path": "/icons/dice/d4.svg",
+      "revision": "b91acf825a02ce17"
+    },
+    {
+      "path": "/icons/dice/d6.svg",
+      "revision": "c2b16dbced7ffa4a"
+    },
+    {
+      "path": "/icons/dice/d8.svg",
+      "revision": "2826621694730887"
+    },
+    {
+      "path": "/icons/geradores-icon.webp",
+      "revision": "596f8a6ccc6ce311"
+    },
+    {
+      "path": "/icons/header-icon.webp",
+      "revision": "b06e2325b5e15b2d"
+    },
+    {
+      "path": "/icons/home-icon.webp",
+      "revision": "d37cbc3d55c8d799"
+    },
+    {
+      "path": "/icons/icon-192.png",
+      "revision": "1a22afe26813fd01"
+    },
+    {
+      "path": "/icons/icon-192.webp",
+      "revision": "542a429b39bd96ad"
+    },
+    {
+      "path": "/icons/icon-512.png",
+      "revision": "3a11ad259eea40c1"
+    },
+    {
+      "path": "/icons/icon-512.webp",
+      "revision": "5fa3f8f5c5b108e0"
+    },
+    {
+      "path": "/icons/icon-exception.webp",
+      "revision": "f4a69e3a3c179c55"
+    },
+    {
+      "path": "/icons/itens-magicos-icon.webp",
+      "revision": "f2cd255b4670cf16"
+    },
+    {
+      "path": "/icons/pwa-icon-source.png",
+      "revision": "3a11ad259eea40c1"
+    },
+    {
+      "path": "/icons/regras-icon.webp",
+      "revision": "74b1496352ad305d"
+    },
+    {
+      "path": "/icons/src/ameacas-icon.svg",
+      "revision": "6d2e6f4d97efe319"
+    },
+    {
+      "path": "/icons/src/geradores-icon.svg",
+      "revision": "479e7f4599437dcf"
+    },
+    {
+      "path": "/icons/src/itens-magicos-icon.svg",
+      "revision": "73f2b76690014053"
+    },
+    {
+      "path": "/icons/src/README.md",
+      "revision": "e46fb06d3fb6df4b"
+    },
+    {
+      "path": "/icons/src/shadowdark-spot-art.svg",
+      "revision": "eb4e7e2e5ba88015"
+    },
+    {
+      "path": "/logo-shadowdark-spot-art.webp",
+      "revision": "6ef09df12abf9908"
+    }
+  ],
+  "paths": [
+    "/.nojekyll",
+    "/branding/astraldark-supplement-banner.png",
+    "/branding/third-party-shadowdark-logo-white.png",
+    "/data/ameacas-tokens.json",
+    "/data/ameacas.json",
+    "/data/catalogo/ancestralidades.json",
+    "/data/catalogo/antecedentes.json",
+    "/data/catalogo/classes.json",
+    "/data/catalogo/itens-magicos.json",
+    "/data/catalogo/magias.json",
+    "/data/catalogo/regras-homebrew.json",
+    "/data/escudo-shadowdark.json",
+    "/data/tabelas/algo-acontece.json",
+    "/data/tabelas/armadilhas.json",
+    "/data/tabelas/armas-comuns.json",
+    "/data/tabelas/assentamento-alinhamento.json",
+    "/data/tabelas/assentamento-distrito.json",
+    "/data/tabelas/assentamento-nome-estilo.json",
+    "/data/tabelas/assentamento-nome-exemplos.json",
+    "/data/tabelas/assentamento-poi-academico.json",
+    "/data/tabelas/assentamento-poi-alto.json",
+    "/data/tabelas/assentamento-poi-artesao.json",
+    "/data/tabelas/assentamento-poi-baixo.json",
+    "/data/tabelas/assentamento-poi-castelo.json",
+    "/data/tabelas/assentamento-poi-comercial.json",
+    "/data/tabelas/assentamento-poi-periferia.json",
+    "/data/tabelas/assentamento-poi-religioso.json",
+    "/data/tabelas/assentamento-tipo.json",
+    "/data/tabelas/atividade-criaturas.json",
+    "/data/tabelas/distancia-inicial-encontro.json",
+    "/data/tabelas/encontro-artico.json",
+    "/data/tabelas/encontro-cavernas.json",
+    "/data/tabelas/encontro-deserto.json",
+    "/data/tabelas/encontro-distrito-alto.json",
+    "/data/tabelas/encontro-distrito-artesao.json",
+    "/data/tabelas/encontro-distrito-baixo.json",
+    "/data/tabelas/encontro-distrito-comercial.json",
+    "/data/tabelas/encontro-distrito-do-castelo.json",
+    "/data/tabelas/encontro-distrito-religioso.json",
+    "/data/tabelas/encontro-distrito-universitario.json",
+    "/data/tabelas/encontro-florestas.json",
+    "/data/tabelas/encontro-montanhas.json",
+    "/data/tabelas/encontro-oceano.json",
+    "/data/tabelas/encontro-pantanos.json",
+    "/data/tabelas/encontro-periferia.json",
+    "/data/tabelas/encontro-pradarias.json",
+    "/data/tabelas/encontro-rios-e-costas.json",
+    "/data/tabelas/encontro-ruinas.json",
+    "/data/tabelas/encontro-selva.json",
+    "/data/tabelas/encontro-tavernas.json",
+    "/data/tabelas/encontro-tumbas.json",
+    "/data/tabelas/encontro-tuneis-profundos.json",
+    "/data/tabelas/falha-magica-diabolica-1-3.json",
+    "/data/tabelas/falha-magica-diabolica-4-5.json",
+    "/data/tabelas/falha-magica-mago-1-2.json",
+    "/data/tabelas/falha-magica-mago-3-4.json",
+    "/data/tabelas/falha-magica-mago-5.json",
+    "/data/tabelas/itens-magicos-aleatorios.json",
+    "/data/tabelas/loja-clientes-interessantes.json",
+    "/data/tabelas/loja-nome-conhecida.json",
+    "/data/tabelas/loja-padrao.json",
+    "/data/tabelas/loja-precaria.json",
+    "/data/tabelas/loja-refinada.json",
+    "/data/tabelas/nivel-perigo.json",
+    "/data/tabelas/penitencia-sacerdote.json",
+    "/data/tabelas/perigos-ambientais.json",
+    "/data/tabelas/pnj-ancestralidade.json",
+    "/data/tabelas/pnj-caracteristicas.json",
+    "/data/tabelas/pnj-idade.json",
+    "/data/tabelas/pnj-nome-ancestralidade.json",
+    "/data/tabelas/pnj-ocupacao.json",
+    "/data/tabelas/pnj-riqueza.json",
+    "/data/tabelas/reacao.json",
+    "/data/tabelas/rival-nivel.json",
+    "/data/tabelas/rival-renome.json",
+    "/data/tabelas/rival-segredo.json",
+    "/data/tabelas/rumores-taverna.json",
+    "/data/tabelas/solodark-oraculo-detalhe.json",
+    "/data/tabelas/solodark-oraculo.json",
+    "/data/tabelas/tabelas-index.json",
+    "/data/tabelas/tesouro-encontro-po.json",
+    "/data/tabelas/tesouros-0-3.json",
+    "/data/tabelas/tesouros-10-mais.json",
+    "/data/tabelas/tesouros-4-6.json",
+    "/data/tabelas/tesouros-7-9.json",
+    "/data/tabelas/teste-encontro.json",
+    "/data/tabelas/vidente-penitencia.json",
+    "/data/tabelas/vidente-sacrificio-falha-grave.json",
+    "/data/tabelas/xp-tesouro.json",
+    "/fonts/JBLACK.TTF",
+    "/fonts/JBLACK.TXT",
+    "/icons/ameacas-icon.webp",
+    "/icons/dice/d10.svg",
+    "/icons/dice/d100.svg",
+    "/icons/dice/d12.svg",
+    "/icons/dice/d20.svg",
+    "/icons/dice/d3.svg",
+    "/icons/dice/d4.svg",
+    "/icons/dice/d6.svg",
+    "/icons/dice/d8.svg",
+    "/icons/geradores-icon.webp",
+    "/icons/header-icon.webp",
+    "/icons/home-icon.webp",
+    "/icons/icon-192.png",
+    "/icons/icon-192.webp",
+    "/icons/icon-512.png",
+    "/icons/icon-512.webp",
+    "/icons/icon-exception.webp",
+    "/icons/itens-magicos-icon.webp",
+    "/icons/pwa-icon-source.png",
+    "/icons/regras-icon.webp",
+    "/icons/src/ameacas-icon.svg",
+    "/icons/src/geradores-icon.svg",
+    "/icons/src/itens-magicos-icon.svg",
+    "/icons/src/README.md",
+    "/icons/src/shadowdark-spot-art.svg",
+    "/logo-shadowdark-spot-art.webp"
+  ]
+}
